@@ -1,5 +1,3 @@
-# Instalação
-
 ## Composer
 Se você já conhece o Composer, simplesmente adicione a dependência abaixo à diretiva "require" seu composer.json:
 
