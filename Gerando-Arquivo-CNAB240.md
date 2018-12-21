@@ -7,18 +7,17 @@ Exemplo:
 
 2. Crie um array para seu arquivo, informando as posições e seus respectivos valores;
 Exemplo:
-$headerArquivo = [1 => 756,
-        2 => 0,
-        3 => 0,
+`$headerLote = [1 => null,
+        2 => 0001,
+        3 => 1,
         4 => "",
-        5 => 1,
-        6 => 4848725160,
-        7 => "",
-        8 => 5678,
-        9 => "1",
-        10 => 234654976213,
-      ];
-
+        5 => 01,
+        6 => "",
+        7 => 040,
+        8 => "",
+        9 => 1,
+        10 => 234654976,
+    ];`
 ***
 
 3. Passe o segmento criado como parâmetro para seu método set, utilizando sua instância.
