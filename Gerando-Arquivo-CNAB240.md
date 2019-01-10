@@ -29,3 +29,11 @@ Exemplo:
 4. Por último, chame o método gerar através da instancia criada, informando o Layout do Arquivo, Nome do Arquivo e caminho, se necessário.
 Exemplo:
 `$instanciaCnab240->gerar("Sicoob081", "arquivoSicoob081.txt");`
+
+***
+
+Opcional: preencha com `null` as informações repetidas(apenas no Header Arquivo coloque o valor).
+- Código do banco;
+- Número de inscrição da empresa;
+- Agência;
+- Conta;
