@@ -30,7 +30,7 @@ Exemplo:
 Exemplo:
 `$instanciaCnab240->gerar("Sicoob081", "arquivoSicoob081.txt");`
 
-***
+*** 
 
 Opcional: preencha com `null` as informações repetidas(apenas no Header Arquivo coloque o valor).
 - Código do banco;
