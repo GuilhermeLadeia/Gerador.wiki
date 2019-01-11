@@ -1,4 +1,5 @@
 ## Composer
+Crie um projeto na ide desejada, depois disso basta criar um arquivo composer dentro da pasta do projeto criado.
 Se você já conhece o Composer, simplesmente adicione a dependência abaixo à diretiva "require" seu composer.json:
 
 `"guilhermeladeia/gerador":"dev-master"`
