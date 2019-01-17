@@ -39,3 +39,7 @@ Exemplo:
 Exemplo:
 `$instanciaAgz->gerar("Agz02", "arquivoAgz02.txt", "C:\xampp\htdocs");
 
+***
+
+6. Execute o arquivo.php e o arquivo será gerado.
+
