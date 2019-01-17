@@ -1,4 +1,4 @@
-![](https://prnt.sc/lxhbuj)Preencha as posições com seus respectivos valores nos arrays Header Arquivo, Header Lote, entre outros, que se encontram no documento index.php, e depois execute-o.
+Preencha as posições com seus respectivos valores nos arrays Header Arquivo, Header Lote, entre outros, que se encontram no documento index.php, e depois execute-o.
 1. Crie uma instancia da classe que ira gerar seu arquivo.
 Exemplo:
 `$instanciaCnab240 = new \Cnab240\Cnab240();`
