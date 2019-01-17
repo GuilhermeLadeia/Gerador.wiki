@@ -43,3 +43,6 @@ Exemplo:
 
 6. Execute o arquivo.php e o arquivo será gerado.
 
+***
+
+OBS: Informações repetidas não precisam ser informadas novamente.
